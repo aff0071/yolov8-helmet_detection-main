@@ -1,0 +1,118 @@
+# LW-YOLOv8 安全帽检测项目依赖包
+# 基于轻量级YOLOv8的安全帽佩戴检测算法
+
+# 核心深度学习框架
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Ultralytics YOLO框架
+ultralytics>=8.0.0
+
+# 计算机视觉和图像处理
+opencv-python>=4.6.0
+opencv-contrib-python>=4.6.0
+Pillow>=9.0.0
+
+# 数据处理和科学计算
+numpy>=1.21.0
+pandas>=1.3.0
+scipy>=1.7.0
+
+# 机器学习工具
+scikit-learn>=1.0.0
+
+# 可视化工具
+matplotlib>=3.3.0
+seaborn>=0.11.0
+plotly>=5.0.0
+
+# 配置文件处理
+PyYAML>=6.0
+pyyaml-include>=1.3.0
+
+# 网络请求和API
+requests>=2.25.0
+urllib3>=1.26.0
+
+# 进度条和日志
+tqdm>=4.62.0
+psutil>=5.8.0
+
+# 图像增强和处理
+albumentations>=1.0.0
+imgaug>=0.4.0
+
+# 验证和检查工具
+thop>=0.1.0  # 用于FLOPs计算
+fvcore>=0.1.5  # Facebook的计算机视觉核心库
+
+# 导出和推理优化 (可选)
+onnx>=1.12.0
+onnxruntime>=1.12.0
+openvino>=2022.3.0
+
+# 云端和部署相关 (可选)
+boto3>=1.20.0  # AWS支持
+google-cloud-storage>=2.0.0  # Google Cloud支持
+
+# 数据集和标注工具
+roboflow>=1.0.0  # 数据集管理
+labelImg>=1.8.0  # 标注工具
+
+# 测试和开发工具 (开发环境)
+pytest>=6.0.0
+pytest-cov>=3.0.0
+black>=22.0.0
+isort>=5.10.0
+flake8>=4.0.0
+
+# Jupyter和可视化 (开发环境)
+jupyter>=1.0.0
+ipywidgets>=7.6.0
+notebook>=6.4.0
+
+# 性能监控和分析
+tensorboard>=2.8.0
+wandb>=0.12.0  # Weights & Biases实验跟踪
+
+# 多进程和并行处理
+multiprocess>=0.70.0
+
+# 系统信息获取
+GPUtil>=1.4.0  # GPU使用监控
+py-cpuinfo>=8.0.0  # CPU信息
+
+# 时间和日期处理
+python-dateutil>=2.8.0
+
+# 类型检查和开发工具
+typing-extensions>=4.0.0
+
+# 文件格式支持
+pycocotools>=2.0.4  # COCO数据集支持
+lxml>=4.6.0  # XML解析
+
+# 高级图像处理
+kornia>=0.6.0  # 可微分计算机视觉库
+
+# 数据增强和预处理
+imgaug>=0.4.0
+shapely>=1.8.0  # 几何形状处理
+
+# Web应用和可视化 (可选)
+streamlit>=1.20.0  # Web界面
+gradio>=3.0.0  # ML应用界面
+dash>=2.0.0  # 仪表板
+
+# 模型压缩和优化 (可选)
+torch-pruning>=1.0.0  # 模型剪枝
+ptflops>=0.6.0  # PyTorch FLOPs计算
+
+# 分布式训练支持
+accelerate>=0.15.0
+
+# 其他工具库
+rich>=12.0.0  # 终端美化输出
+colorama>=0.4.0  # 跨平台彩色终端文本
+pathlib2>=2.3.0  # 路径处理增强 
